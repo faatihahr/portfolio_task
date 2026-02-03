@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faatihah Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <span class="navbar-brand mb-0 h1">My Portfolio | Faatihah</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to My Portfolio</h1>
+            <p class="hero-subtitle"><span id="typewriter">IT Teacher</span></p>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <main class="py-5">
+        <div class="container">
+            
+            <section class="mb-5">
+                <div class="text-center mb-5">
+                    <h2 class="section-title">My Projects</h2>
+                    <p class="section-subtitle">Here are some of my recent projects and accomplishments.</p>
+                </div>
+
+                <div class="row g-4">
+                    <!-- Projects Card -->
+                    <div class="col-md-4">
+                        <div class="card hero-card h-100 shadow-sm">
+                            <img src="public/assets/catching-cakes.png" 
+                                 class="card-img-top" alt="Catching the Cake">
+                            <div class="card-body">
+                                <h5 class="card-title">Catching the Cake</h5>
+                                <p class="card-text">A fun and interactive birthday game built with Next.js and Phaser</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-top-0">
+                                <button class="btn btn-sm btn-danger w-100 hero-btn" data-hero="Catching the Cake" data-bs-toggle="modal" data-bs-target="#heroModal">
+                                    Learn More
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card hero-card h-100 shadow-sm">
+                            <img src="public/assets/restyled.png" 
+                                 class="card-img-top" alt="Restyled">
+                            <div class="card-body">
+                                <h5 class="card-title">Restyled</h5>
+                                <p class="card-text">Your personal AI fashion stylist</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-top-0">
+                                <button class="btn btn-sm btn-danger w-100 hero-btn" data-hero="Restyled" data-bs-toggle="modal" data-bs-target="#heroModal">
+                                    Learn More
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card hero-card h-100 shadow-sm">
+                            <img src="public/assets/circle.png" 
+                                 class="card-img-top" alt="Circle">
+                            <div class="card-body">
+                                <h5 class="card-title">Circle</h5>
+                                <p class="card-text">Circle is a online community like twitter or X.</p>
+                            </div>
+                            <div class="card-footer bg-transparent border-top-0">
+                                <button class="btn btn-sm btn-danger w-100 hero-btn" data-hero="Circle" data-bs-toggle="modal" data-bs-target="#heroModal">
+                                    Learn More
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- About Section -->
+            <section class="about-section py-5 mt-5">
+                <div class="text-center">
+                    <h2 class="about-title mb-4">About Me</h2>
+                    <img src="public/assets/profile.jpg" alt="Profile" class="hero-avatar mx-auto mb-4">
+                    <p class="about-text">
+                        I'm a Jakarta-based fullstack developer who creates web applications that are both functional and visually appealing.
+                        I specialize in building modern web apps with React, Next.js, Node.js, and PostgreSQL. With 3+ years of experience, I bring ideas to life through clean code and intuitive design.
+                        When I'm not coding, you can find me exploring new technologies, contributing to open source, or enjoying a good cup of coffee.
+                    </p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <p class="mb-0">&copy; 2026 My Marvel Favorites | Designed with <span class="heart">❤</span> by Faatihah using Bootstrap</p>
+    </footer>
+
+    <!-- Modal untuk Detail Hero -->
+    <div class="modal fade" id="heroModal" tabindex="-1">
+        <div class="modal-dialog">
+            <div class="modal-content">
+                <div class="modal-header bg-danger text-white">
+                    <h5 class="modal-title" id="heroModalLabel">Hero Details</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <p id="heroDetails">Loading...</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="src/script.js"></script>
+</body>
+</html>
